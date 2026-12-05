@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ronak Kalra</h1>
 
 <p align="center">
-  Building data-quality, governance and ELT systems for commercial analytics
+  Building Data, AI & Governance systems
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 ---
 
-I believe high-quality, well-governed data is the foundation of every good decision — and that agentic, AI-driven systems are the next step in scaling it. **2+ years** architecting ETL, data-quality and access-governance pipelines across Python, SQL, Databricks and the Microsoft Power Platform.
+I believe high-quality, well-governed data is the foundation of every good decision — and that agentic, AI-driven systems are the next step in scaling it. **2+ years** architecting ETL, data-quality and access-governance pipelines.
 
 ## Featured
 
